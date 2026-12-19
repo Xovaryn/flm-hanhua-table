@@ -1,0 +1,51 @@
+{
+  "name": "示例汉化表 · 分类开关演示",
+  "author": "Xovaryn",
+  "version": 1,
+  "note": "配合 README.md 使用：演示 categories / translations / prefix / regex / months / fallback。fallback=true 时内置默认表继续兜底，这里只覆盖少量词条；关掉某个分类开关，该分类的词条就会恢复英文。",
+  "fallback": true,
+  "categories": [
+    {
+      "id": "instrument",
+      "name": "乐器",
+      "keys": ["Kick", "Snare", "Clap"]
+    },
+    {
+      "id": "rack",
+      "name": "机架",
+      "keys": ["Channel Rack", "Clear Rack", "Close Rack"]
+    },
+    {
+      "id": "sampler",
+      "name": "采样器",
+      "keys": ["Drum Samples", "Drumpad", "One Shot"]
+    }
+  ],
+  "translations": {
+    "Kick": "底鼓",
+    "Snare": "军鼓",
+    "Clap": "拍手",
+    "Channel Rack": "通道机架",
+    "Clear Rack": "清空机架",
+    "Close Rack": "关闭机架",
+    "Drum Samples": "鼓采样",
+    "Drumpad": "鼓垫",
+    "One Shot": "单次触发",
+    "Save": "保存",
+    "Cancel": "取消"
+  },
+  "prefix": {
+    "Speed: ": "速度：",
+    "Level: ": "电平："
+  },
+  "regex": [
+    {
+      "pattern": "^Tempo: (\\d+) BPM$",
+      "replacement": "速度：$1 BPM"
+    }
+  ],
+  "months": {
+    "september": 9,
+    "october": 10
+  }
+}

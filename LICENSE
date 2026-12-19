@@ -1,0 +1,83 @@
+FL Studio Mobile Chinese Localization
+Proprietary Components License
+
+License Version: 1.0
+Project Name: FL Studio Mobile Chinese Localization (FL Studio Mobile 汉化版)
+Development and Maintenance Teams: Maokit / Xovaryn
+Official Website: https://www.maokit.com/
+
+IMPORTANT NOTICE: This is a proprietary software license, not the GNU GPL, MIT License, or any other open-source license. It applies only to project-owned components that are expressly designated as being licensed under this License and for which the Licensor has the legal authority to grant a license. The presence of this file does not change the licenses governing other works or retroactively revoke rights validly granted under earlier versions.
+
+SECTION 1. DEFINITIONS AND SCOPE
+
+1. "Project" means the FL Studio Mobile Chinese Localization (FL Studio Mobile 汉化版) project developed and maintained by the Maokit / Xovaryn teams.
+2. "Licensor" means the individual or other rights holder who owns the copyright in a particular project-owned component or has the legal authority to sublicense it. Maokit and Xovaryn are team names; neither automatically constitutes a separate legal entity by virtue of this License.
+3. "Project-Owned Components" means original localization implementations, translation resources, extension plugins, settings panels, associated program code, graphical assets, accompanying documentation, and similar materials that the Licensor is authorized to license and that are expressly identified in the applicable version or release notes as being subject to this License.
+4. "User" means an individual or organization that obtains and uses the relevant components through lawful channels.
+5. Third-party code, software, fonts, assets, and plugins governed by other licenses are not subject to relicensing under this License. Their use and distribution remain governed by their respective applicable license terms. If a component is expressly subject to separate licensing terms, those valid terms govern that component.
+
+SECTION 2. FREE DOWNLOADS AND BASIC FEATURES
+
+1. The Project follows a "free download, free basic features, paid unlocks for certain features" model. Users may obtain installation packages through lawful download channels provided by the Project and use the basic features expressly made available at no charge. Before localization is unlocked, the interface may default to English.
+2. Subject to compliance with this License and all other applicable licenses, the Licensor grants Users a limited, non-exclusive, non-transferable license to install and use the applicable Project-Owned Components on devices they are lawfully entitled to use.
+3. Free download or free use does not mean that Project-Owned Components are open-source, that Users are entitled to obtain their source code, or that the Licensor has waived any associated copyright.
+4. Unless the Licensor expressly permits otherwise or applicable law provides otherwise, this Section grants rights to install and use, but does not grant rights to publicly redistribute, commercially resell, or sublicense the components.
+
+SECTION 3. LOCALIZATION AND PAID PLUGIN LICENSES
+
+1. Localization features and certain extension plugins may require a separate purchase or valid authorization before use. The specific paid features, prices, and scope of access are governed by the clear information provided through official channels before purchase.
+2. After obtaining a paid license, Users may use the relevant features within the scope expressly stated at the time of purchase. Purchasing a license does not transfer copyright, source code, or any other intellectual property rights in Project-Owned Components.
+3. License duration, permitted number of devices, device binding and device-change procedures, feature-update coverage, customer support, and refund conditions are governed by the transaction terms clearly disclosed before purchase and validly agreed upon, together with applicable law. This License does not independently impose any undisclosed device limit or service term.
+4. The Licensor must provide the benefits due under an effective purchase agreement and may not retroactively deprive Users of rights they have lawfully acquired merely by updating this License.
+
+SECTION 4. RESERVATION OF RIGHTS AND USE RESTRICTIONS
+
+Except where expressly permitted by applicable law, separately authorized in writing by the relevant rights holder, or already permitted under another valid license, Users may not, without the Licensor's prior authorization:
+
+1. Copy and publicly upload, distribute, make available for download, sell, rent, repackage, or sublicense Project-Owned Components or paid plugins, including by releasing them under another name;
+2. Use copyright-protected program code, translation resources, or assets from Project-Owned Components to create and distribute unauthorized derivative products;
+3. Misappropriate, resell, or forge license keys, or transfer or share paid-use entitlements with others in violation of valid licensing rules that have been disclosed to Users;
+4. Circumvent effective license-verification measures protected by applicable law for the purpose of obtaining paid features without authorization; or
+5. Remove, falsify, or misappropriate copyright notices, author attributions, or source identifications lawfully included in Project-Owned Components.
+
+This Section does not restrict Users' mandatory rights under applicable law or rights already obtained under another valid license. Acts such as necessary backups and interoperability research, to the extent permitted by law, are governed by applicable law.
+
+SECTION 5. USER-CREATED CONTENT AND THIRD-PARTY PLUGINS
+
+1. Lawful rights in original music, project files, translation tables, or other original content created by Users through the software do not automatically transfer to the Licensor merely because the Project was used.
+2. Independent plugins, translation tables, and other resources developed and owned by Users are, as a general rule, licensed at the discretion of their respective rights holders. Importing them into the Project does not transfer their copyright to the Licensor.
+3. Users must comply with the licenses and other valid usage terms of any third-party plugins, fonts, assets, or other materials they obtain or use.
+
+SECTION 6. HISTORICAL VERSIONS AND OTHER LICENSES
+
+1. This License applies only to those portions of the applicable versions or components that are expressly designated as being subject to it, beginning with their official adoption of this License, and that the Licensor is legally entitled to license on these terms. Merely adding or replacing this file in a repository does not automatically change the licensing status of historical versions or third-party components.
+2. Rights lawfully granted under GNU GPL-3.0 or any other valid license for historical versions are not automatically revoked or reduced by publication of this License, replacement of a license file, or the introduction of paid features in subsequent versions.
+3. Whether a particular piece of code in a historical version is governed by GPL-3.0 or another license depends on the effective license notices, code provenance, and ownership of rights at that time. Any continuing obligations under open-source licenses must still be fulfilled according to their original terms.
+
+SECTION 7. UPDATES, SERVICES, AND CHANGES TO THIS LICENSE
+
+1. The Licensor may release feature updates, compatibility fixes, or new versions as needed for development and maintenance, and will announce material changes through the Project's official channels.
+2. If this License is materially amended, the Licensor shall assign a new license version and publish it appropriately. New terms generally apply to components or transactions that expressly adopt the updated version thereafter and do not automatically alter existing licenses or purchase agreements.
+3. Changes to paid services, license durations, or other purchased entitlements are governed by the parties' existing valid agreements and applicable law.
+
+SECTION 8. DISCLAIMER AND LIABILITY
+
+1. To the extent permitted by applicable law, Project-Owned Components are provided in their condition at the time of delivery. Differences in device models, operating systems, version compatibility, and other environments may cause defects, errors, or temporary unavailability.
+2. The Licensor shall fulfill its obligations within the scope of services it has actually promised. This License does not constitute an indefinite guarantee of features, update periods, or continuous online services that have not been expressly promised.
+3. Nothing in this License excludes or limits consumer rights, statutory liability, or legal remedies that cannot lawfully be excluded or limited under applicable law.
+
+SECTION 9. THIRD-PARTY RIGHTS
+
+1. This License grants only such rights to use Project-Owned Components as the Licensor has the authority to grant. It does not relicense any underlying software, trademarks, assets, or other content owned by third parties.
+2. References to third-party product names in the Project's name are solely for identifying the subject to which the Project relates and do not imply that Maokit / Xovaryn owns the relevant trademarks or other third-party rights.
+
+SECTION 10. PUBLICATION, CONTACT, AND EFFECTIVE DATE
+
+1. This is Version 1.0 of the License. It takes effect for a particular component or version when the Project first expressly announces through an official channel that the component or version is subject to this License. The applicable publication date is determined by the corresponding official release record.
+2. Official Project channels:
+   Website: https://www.maokit.com/
+   GitHub Repository: https://github.com/Xovaryn/FLM_zh-cn
+3. Licensing, copyright, or service inquiries relating to this License may be directed to the contact channels published through the official sources above. Disputes arising from formal transactions shall be handled in accordance with applicable law and the relevant valid agreements.
+
+Copyright in each Project-Owned Component remains with its actual lawful copyright holder.
+All rights not expressly granted under this License are reserved.
